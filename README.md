@@ -1,22 +1,13 @@
-# Hi, I’m Lasandu 👋
+# Lasandu Manujaya
 
-I’m into computer engineering. My favorite question is what happens
-between a line of C++ and the hardware that runs it.
+**Computer Engineering Student · University of Ruhuna, Sri Lanka**
 
-```console
-$ whoami
-Lasandu Manujaya
-```
+I study how choices in C++ affect the way a program runs, from who owns an object in memory to how efficiently a processor can access its data.
 
-### What I’m exploring
+## Technical interests
 
-- **C++ and memory** · Where objects live, who owns them, and when they disappear.
-- **Data structures and algorithms** · How the choice of a data structure changes the cost of an operation.
-- **Computer architecture** · How a processor turns instructions into work.
+- **Systems programming** — Object lifetimes, memory ownership, and resource management in C++.
+- **Data structures and algorithms** — Choosing representations that balance runtime and memory use.
+- **Computer architecture** — How processors execute instructions and how cache behavior affects performance.
 
-<details>
-<summary>One last C++ thought</summary>
-
-My pointers are smart. I’m still learning.
-
-</details>
+[Connect on LinkedIn](https://www.linkedin.com/in/lasandu-manujaya-0a786a348)
