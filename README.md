@@ -1,44 +1,22 @@
-<div align="center">
-  <h1>⚡ INITIALIZING SYSTEM ARCHITECT...</h1>
-  <p><i>"Bridging the gap between hardware execution and software logic."</i></p>
-</div>
+# Hi, I’m Lasandu 👋
 
-```cpp
-#include <iostream>
-#include <memory>
-#include <bitset>
+I’m into computer engineering. My favorite question is what happens
+between a line of C++ and the hardware that runs it.
 
-#define MAX_CAFFEINE 0xFF
+```console
+$ whoami
+Lasandu Manujaya
+```
 
-class LasanduManujaya {
-private:
-    const char* base_location = "Lasadu_LK";
-    uint8_t system_status = MAX_CAFFEINE;
-    
-public:
-    LasanduManujaya() {
-        std::cout << "[ OK ] Kernel booted. Allocating memory for Computer Engineering..." << std::endl;
-    }
+### What I’m exploring
 
-    void execute_daily_routine() {
-        // The grind loop: High performance, zero memory leaks.
-        while (system_status > 0x00) {
-            master_dsa();
-            write_low_level_code();
-            optimize_architecture();
-        }
-    }
+- **C++ and memory** · Where objects live, who owns them, and when they disappear.
+- **Data structures and algorithms** · How the choice of a data structure changes the cost of an operation.
+- **Computer architecture** · How a processor turns instructions into work.
 
-    ~LasanduManujaya() {
-        std::cout << "Segmentation fault (core dumped) - Just kidding, I handle my pointers." << std::endl;
-    }
-};
+<details>
+<summary>One last C++ thought</summary>
 
-int main(int argc, char** argv) {
-    // Smart pointers for a smart dev 🧠
-    std::unique_ptr<LasanduManujaya> dev = std::make_unique<LasanduManujaya>();
-    
-    dev->execute_daily_routine();
-    
-    return 0; // Code unreachable: the pursuit of knowledge never stops.
-}
+My pointers are smart. I’m still learning.
+
+</details>
